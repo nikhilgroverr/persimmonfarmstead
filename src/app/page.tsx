@@ -6,6 +6,7 @@ import Services from "@/components/Services";
 import Stays from "@/components/Stays";
 import Amenities from "@/components/Amenities";
 import Location from "@/components/Location";
+import Instagram from "@/components/Instagram";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 
@@ -20,6 +21,7 @@ export default function Home() {
       <Stays />
       <Amenities />
       <Location />
+      <Instagram />
       <CTA />
       <Footer />
     </main>
