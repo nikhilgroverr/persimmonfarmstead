@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terracotta: #b5703f;
+  --color-terracotta-dark: #8a5328;
+  --color-cream: #f5ebdd;
+  --color-cream-soft: #fffdf9;
+  --color-accent: #d98e4c;
+  --color-ink: #2b1b11;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream-soft);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
