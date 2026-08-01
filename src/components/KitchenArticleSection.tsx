@@ -8,7 +8,7 @@ const fadeUp = {
   show: (i: number = 0) => ({
     opacity: 1,
     y: 0,
-    transition: { duration: 0.85, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.85, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] as const },
   }),
 };
 
@@ -66,7 +66,7 @@ export default function KitchenArticleSection() {
             >
               <span style={{ width: 30, height: "1px", background: "#d98e4c" }} />
               <span className="font-body text-[10px] tracking-[0.4em] uppercase" style={{ color: "#d98e4c" }}>
-                II — The Farm Kitchen
+                From Our Kitchen
               </span>
             </motion.div>
 
@@ -79,7 +79,7 @@ export default function KitchenArticleSection() {
               className="font-display leading-[1.05] mb-8"
               style={{ fontSize: "clamp(2.3rem, 5vw, 4.2rem)", letterSpacing: "-0.025em" }}
             >
-              <span style={{ color: "#f7f2e8" }}>The food is why</span>
+              <span style={{ color: "#f7f2e8" }}>Nothing here</span>
               <br />
               <span
                 className="italic"
@@ -90,7 +90,7 @@ export default function KitchenArticleSection() {
                   backgroundClip: "text",
                 }}
               >
-                people come back
+                comes from a packet
               </span>
             </motion.h2>
 
@@ -107,12 +107,13 @@ export default function KitchenArticleSection() {
                 className="font-display italic float-left mr-3 leading-none"
                 style={{ fontSize: "3.6rem", color: "#d98e4c", marginTop: "0.05em" }}
               >
-                A
+                E
               </span>
-              sk any returning guest what they remember, and it's rarely the
-              room — it's the food. Fresh juice pressed from the orchard,
-              eggs exactly your way, a slow-cooked mutton on a cold night. A
-              family kitchen, not a hotel line, and that's the whole point.
+              very meal begins the same way it always has here — with
+              whatever the garden and the day's market gave us. No fixed
+              menu, no walk-in freezer, no shortcuts. Just a family cooking
+              the way they would for their own table, and setting one more
+              place for you.
             </motion.p>
 
             <motion.div
@@ -128,10 +129,10 @@ export default function KitchenArticleSection() {
               </svg>
               <div>
                 <p className="font-display italic text-[18px] mb-1.5" style={{ color: "#f7f2e8" }}>
-                  Some of the best food we ate in Manali.
+                  Tasted like someone's grandmother had cooked it herself.
                 </p>
                 <p className="font-body text-[10.5px] tracking-[0.15em] uppercase" style={{ color: "rgba(247,242,232,0.4)" }}>
-                  — A Guest, on Google
+                  — A Guest, on TripAdvisor
                 </p>
               </div>
             </motion.div>
@@ -146,7 +147,7 @@ export default function KitchenArticleSection() {
               className="group inline-flex items-center gap-3 font-body text-[12px] font-semibold tracking-[0.18em] uppercase rounded-full pl-1 pr-1.5 py-1.5"
               style={{ border: "1px solid rgba(217,142,76,0.35)", color: "#f0c987" }}
             >
-              <span className="pl-5">Read the food story</span>
+              <span className="pl-5">Taste the story</span>
               <span
                 className="flex items-center justify-center rounded-full transition-transform duration-300 group-hover:translate-x-0.5"
                 style={{ width: 30, height: 30, background: "linear-gradient(135deg, #d98e4c, #b5703f)" }}
