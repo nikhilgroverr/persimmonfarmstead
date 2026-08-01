@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --color-terracotta: #b5703f;
-  --color-terracotta-dark: #8a5328;
-  --color-cream: #f5ebdd;
-  --color-cream-soft: #fffdf9;
-  --color-accent: #d98e4c;
-  --color-ink: #2b1b11;
+  --color-terracotta: #243028;
+  --color-terracotta-dark: #1a2420;
+  --color-cream: #ede4d0;
+  --color-cream-soft: #f7f2e8;
+  --color-accent: #d4a853;
+  --color-ink: #1a2218;
 }
 
 html {
